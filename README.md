@@ -57,27 +57,11 @@ npm run build
 npm run preview   # local production preview
 ```
 
-Output: `dist/`.
 
----
+## Deployed on Vercel (DriveEasy)
 
-## Deploy on Vercel (recommended)
+Link - https://vehicle-rental-management-system-tawny.vercel.app/
 
-1. Push this project to a **GitHub** repository (root should contain `package.json` and `vite.config.js`).
-2. Sign in at [vercel.com](https://vercel.com) and **Import** the repository.
-3. Vercel detects **Vite**: leave defaults (`npm run build`, output `dist`).
-4. Deploy. The included `vercel.json` maps SPA routes to `index.html`.
-
-Environment variables are optional for this demo (no API keys).
-
----
-
-## Deploy via GitHub + Vercel summary
-
-1. **GitHub**: create a new repo → `git init` in this folder (if needed) → `git add .` → `git commit` → `git remote add origin …` → `git push -u origin main`.
-2. **Vercel**: New Project → Import Git Repository → pick the repo → Deploy.
-
----
 
 ## Licence / images
 
